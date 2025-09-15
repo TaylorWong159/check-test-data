@@ -1,0 +1,25 @@
+{
+  "name": "check-test-data",
+  "displayName": "Check Test Data",
+  "description": "Kattis Check Test Data Syntax Highlighting",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.104.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [{
+      "id": "ctd",
+      "aliases": ["Check Test Data", "ctd"],
+      "extensions": [".ctd"],
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "ctd",
+      "scopeName": "source.ctd",
+      "path": "./syntaxes/ctd.tmLanguage.json"
+    }]
+  }
+}
